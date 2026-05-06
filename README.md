@@ -5,8 +5,7 @@ Mastering Cybersecurity: A Strategic Roadmap from Zero to Career
 
 #Visão Geral
 
-Este documento apresenta uma introdução estruturada à **cibersegurança**, com foco na aplicação de **engenharia de prompt** para formular perguntas mais eficazes, melhorar análises e fortalecer a tomada de decisão em contextos técnicos.
-
+Este documento apresenta uma introdução estruturada à **cibersegurança**
 ---
 
 ## O que é Cibersegurança?
